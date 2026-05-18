@@ -1,0 +1,72 @@
+{
+  "start_date": "2024-01-01",
+  "end_date": "2025-12-31",
+  "output_dir": "/Users/braydenchien/Desktop/Trading/Sanctions/data/time_series",
+  "series": {
+    "usd_cny": {
+      "label": "USD/CNY",
+      "symbol": "USDCNY=X",
+      "country": "China",
+      "role": "secondary_target",
+      "required_by_plan": false,
+      "row_count": 519
+    },
+    "usd_inr": {
+      "label": "USD/INR",
+      "symbol": "USDINR=X",
+      "country": "India",
+      "role": "secondary_target",
+      "required_by_plan": false,
+      "row_count": 519
+    },
+    "usd_try": {
+      "label": "USD/TRY",
+      "symbol": "USDTRY=X",
+      "country": "Turkey",
+      "role": "secondary_target",
+      "required_by_plan": false,
+      "row_count": 519
+    },
+    "usd_aed": {
+      "label": "USD/AED",
+      "symbol": "USDAED=X",
+      "country": "United Arab Emirates",
+      "role": "secondary_target",
+      "required_by_plan": false,
+      "row_count": 519
+    },
+    "eur_usd": {
+      "label": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "country": "Euro Area",
+      "role": "control",
+      "required_by_plan": true,
+      "row_count": 519
+    },
+    "usd_ils": {
+      "label": "USD/ILS",
+      "symbol": "USDILS=X",
+      "country": "Israel",
+      "role": "plan_context",
+      "required_by_plan": true,
+      "row_count": 519
+    },
+    "dxy": {
+      "label": "DXY",
+      "symbol": "DX-Y.NYB",
+      "country": "United States",
+      "role": "control",
+      "required_by_plan": true,
+      "row_count": 504
+    },
+    "usd_rub": {
+      "label": "USD/RUB",
+      "symbol": "USDRUB=X",
+      "country": "Russia",
+      "role": "optional_context",
+      "required_by_plan": true,
+      "row_count": 519
+    }
+  },
+  "generated_at": "2026-04-27T04:21:37Z"
+}

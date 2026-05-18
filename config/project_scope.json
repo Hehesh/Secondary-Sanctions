@@ -1,0 +1,190 @@
+{
+  "study": {
+    "title": "Wartime Government Communication and FX Markets: A Sentiment-Based Analysis",
+    "war": "Russia-Ukraine War",
+    "war_start": "2022-02-24",
+    "analysis_start": "2024-01-01",
+    "analysis_end": "2025-12-31",
+    "default_max_pages": 30,
+    "target_announcements_per_week_min": 3,
+    "target_announcements_per_week_max": 4,
+    "notes": "Focus on the phase where sanctions-circumvention and third-country-enabler rhetoric became frequent."
+  },
+  "plan_fx_series": [
+    "usd_rub",
+    "eur_usd",
+    "usd_ils",
+    "dxy"
+  ],
+  "keyword_filters": [
+    "russia",
+    "russian",
+    "ukraine",
+    "ukrainian",
+    "sanction",
+    "circumvention",
+    "evasion",
+    "third-country",
+    "shadow fleet",
+    "export control",
+    "military-industrial",
+    "defense",
+    "defence",
+    "sovereignty",
+    "aggression",
+    "ceasefire",
+    "peace",
+    "oil cap",
+    "price cap"
+  ],
+  "sources": [
+    {
+      "slug": "us_treasury",
+      "name": "U.S. Department of the Treasury Press Releases",
+      "listing_queries": [
+        {
+          "label": "press_releases",
+          "first_page": "https://home.treasury.gov/news/press-releases",
+          "template": "https://home.treasury.gov/news/press-releases?page={page}"
+        }
+      ],
+      "base_url": "https://home.treasury.gov",
+      "allowed_path_prefixes": [
+        "/news/press-releases/"
+      ]
+    },
+    {
+      "slug": "eu_consilium",
+      "name": "Council of the European Union Press Releases",
+      "listing_queries": [
+        {
+          "label": "sanctions",
+          "first_page": "https://www.consilium.europa.eu/en/press/press-releases/?keyword=sanctions",
+          "template": "https://www.consilium.europa.eu/en/press/press-releases/?keyword=sanctions&page={page}"
+        },
+        {
+          "label": "ukraine",
+          "first_page": "https://www.consilium.europa.eu/en/press/press-releases/?keyword=ukraine",
+          "template": "https://www.consilium.europa.eu/en/press/press-releases/?keyword=ukraine&page={page}"
+        }
+      ],
+      "base_url": "https://www.consilium.europa.eu",
+      "allowed_path_prefixes": [
+        "/en/press/press-releases/"
+      ]
+    },
+    {
+      "slug": "uk_gov",
+      "name": "GOV.UK Russia Sanctions News and Publications",
+      "listing_queries": [
+        {
+          "label": "russia_sanctions",
+          "first_page": "https://www.gov.uk/search/news-and-communications?keywords=russia%20sanctions",
+          "template": "https://www.gov.uk/search/news-and-communications?keywords=russia%20sanctions&page={page}"
+        },
+        {
+          "label": "ukraine_russia",
+          "first_page": "https://www.gov.uk/search/news-and-communications?keywords=ukraine%20russia",
+          "template": "https://www.gov.uk/search/news-and-communications?keywords=ukraine%20russia&page={page}"
+        }
+      ],
+      "base_url": "https://www.gov.uk",
+      "allowed_path_prefixes": [
+        "/government/news/",
+        "/government/publications/"
+      ]
+    }
+  ],
+  "secondary_sanction_targets": [
+    {
+      "country": "China",
+      "currency": "CNY",
+      "pair": "USD/CNY",
+      "priority": "primary"
+    },
+    {
+      "country": "India",
+      "currency": "INR",
+      "pair": "USD/INR",
+      "priority": "primary"
+    },
+    {
+      "country": "Turkey",
+      "currency": "TRY",
+      "pair": "USD/TRY",
+      "priority": "primary"
+    },
+    {
+      "country": "United Arab Emirates",
+      "currency": "AED",
+      "pair": "USD/AED",
+      "priority": "monitoring"
+    }
+  ],
+  "fx_series": [
+    {
+      "slug": "usd_cny",
+      "label": "USD/CNY",
+      "symbol": "USDCNY=X",
+      "country": "China",
+      "role": "secondary_target",
+      "optional": false
+    },
+    {
+      "slug": "usd_inr",
+      "label": "USD/INR",
+      "symbol": "USDINR=X",
+      "country": "India",
+      "role": "secondary_target",
+      "optional": false
+    },
+    {
+      "slug": "usd_try",
+      "label": "USD/TRY",
+      "symbol": "USDTRY=X",
+      "country": "Turkey",
+      "role": "secondary_target",
+      "optional": false
+    },
+    {
+      "slug": "usd_aed",
+      "label": "USD/AED",
+      "symbol": "USDAED=X",
+      "country": "United Arab Emirates",
+      "role": "secondary_target",
+      "optional": false
+    },
+    {
+      "slug": "eur_usd",
+      "label": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "country": "Euro Area",
+      "role": "control",
+      "optional": false
+    },
+    {
+      "slug": "usd_ils",
+      "label": "USD/ILS",
+      "symbol": "USDILS=X",
+      "country": "Israel",
+      "role": "plan_context",
+      "optional": false
+    },
+    {
+      "slug": "dxy",
+      "label": "DXY",
+      "symbol": "DX-Y.NYB",
+      "country": "United States",
+      "role": "control",
+      "optional": false
+    },
+    {
+      "slug": "usd_rub",
+      "label": "USD/RUB",
+      "symbol": "USDRUB=X",
+      "country": "Russia",
+      "role": "optional_context",
+      "optional": true
+    }
+  ]
+}

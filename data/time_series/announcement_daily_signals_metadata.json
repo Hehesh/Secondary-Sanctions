@@ -1,0 +1,26 @@
+{
+  "start_date": "2024-01-01",
+  "end_date": "2025-12-31",
+  "generated_at": "2026-05-18T22:26:33Z",
+  "attention_proxy_formula": "daily attention proxy = announcement_count + (total_word_count / 1000)",
+  "input_summaries": [
+    {
+      "input_path": "/Users/braydenchien/Desktop/Trading/Sanctions/sentiment_scores/announcements_sentiment_scores.csv",
+      "corpus_slug": "announcements",
+      "rows_read": 114,
+      "rows_used": 114,
+      "duplicate_rows_removed": 0,
+      "rows_outside_window": 0
+    },
+    {
+      "input_path": "/Users/braydenchien/Desktop/Trading/Sanctions/sentiment_scores/manual_consilium_announcements_sentiment_scores.csv",
+      "corpus_slug": "manual_consilium_announcements",
+      "rows_read": 23,
+      "rows_used": 22,
+      "duplicate_rows_removed": 1,
+      "rows_outside_window": 0
+    }
+  ],
+  "cross_corpus_duplicates_skipped_in_all_sources": 0,
+  "output_path": "/Users/braydenchien/Desktop/Trading/Sanctions/data/time_series/announcement_daily_signals.csv"
+}

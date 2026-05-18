@@ -1,0 +1,29 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+
+# Notebook and editor state
+.ipynb_checkpoints/
+.DS_Store
+
+# Local plotting and temp caches
+.cache/
+
+# Generated analysis outputs
+data/time_series/*.png
+data/time_series/*_regression_table.csv
+data/time_series/*_regression_table.png
+data/time_series/*_coefficient_heatmap.png
+data/time_series/*_bar_chart.png
+data/time_series/*_coefficients.csv
+data/time_series/*_panel.csv
+data/time_series/*_summaries.txt
+data/time_series/event_fx_regression_metadata.json
+
+# Other MD files
+PLAN.md
+SCOPE.md

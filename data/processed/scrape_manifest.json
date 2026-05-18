@@ -1,0 +1,39 @@
+{
+  "record_count": 114,
+  "start_date": "2024-01-01",
+  "end_date": "2025-12-31",
+  "max_pages": 30,
+  "max_per_week": 4,
+  "sources": [
+    "us_treasury",
+    "eu_consilium",
+    "uk_gov"
+  ],
+  "source_stats": {
+    "us_treasury": {
+      "listing_pages_scanned": 30,
+      "listing_pages_failed": 0,
+      "candidate_links_seen": 587,
+      "articles_fetched": 302,
+      "articles_kept": 0,
+      "article_failures": 0
+    },
+    "eu_consilium": {
+      "listing_pages_scanned": 60,
+      "listing_pages_failed": 59,
+      "candidate_links_seen": 28,
+      "articles_fetched": 28,
+      "articles_kept": 0,
+      "article_failures": 20
+    },
+    "uk_gov": {
+      "listing_pages_scanned": 60,
+      "listing_pages_failed": 0,
+      "candidate_links_seen": 632,
+      "articles_fetched": 436,
+      "articles_kept": 270,
+      "article_failures": 0
+    }
+  },
+  "generated_at": "2026-04-27T00:32:04Z"
+}
